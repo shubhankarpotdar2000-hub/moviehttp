@@ -1,0 +1,24 @@
+
+
+<mat-card class="example-card">
+  <mat-card-header>
+  
+    <mat-card-title>{{movieInfo.title}}</mat-card-title>
+    
+  </mat-card-header>
+  <img mat-card-image [src]="movieInfo.movieUrl" alt="Movie">
+  <mat-card-content>
+    <p>
+      {{movieInfo.description}}
+    </p>
+    <p> rating : {{movieInfo.rating}}</p>
+  </mat-card-content>
+  <mat-card-actions class="d-flex justify-content-between">
+    <button
+    (click)="onedit(movieInfo)"
+    mat-raised-button color="primary">EDIT</button>
+    <button
+    (click)="onRemovecard(movieInfo.id)"
+    mat-raised-button color="warn" >REMOVE</button>
+  </mat-card-actions>
+</mat-card>
